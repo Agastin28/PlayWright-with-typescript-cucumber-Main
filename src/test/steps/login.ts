@@ -26,6 +26,7 @@ When('User enter the username as {string} and click next button', async function
 When('User enter the password as {string} and click on Login button', async function (password) {
     await loginPage.enterPassword(password);
     await loginPage.clickLogin();
+    fixture.logger.info("Clicked on Login button")
 });
 
 Then('Login should be success: Landing page should be client page', async function () {
